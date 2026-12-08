@@ -1,6 +1,12 @@
 php-twient
 ==============
 
+**This project is no longer maintained.** It targets the legacy Twitter API v1.1,
+which was largely retired after X's 2023 API changes (most v1.1 endpoints now
+require a paid tier, and streaming endpoints were shut down in 2018). It has
+not been updated since 2017 and is not expected to work against the current
+X API. Use at your own risk; no further updates or fixes will be made.
+
 php-twient is a php5.3+ twitter client library and Composer package.
 
 FEATURES
